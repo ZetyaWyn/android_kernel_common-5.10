@@ -3570,6 +3570,9 @@ static char *custom_module_blacklist[] = {
 #if IS_BUILTIN(CONFIG_ZSMALLOC)
     "zsmalloc",
 #endif
+#if IS_BUILTIN(CONFIG_TCP_CONG_ROCCET)
+    "tcp_roccet",
+#endif
 };
 
 static bool blacklisted(const char *module_name)
